@@ -106,4 +106,4 @@ Reading a v1 lock upgrades it offline: installed skills matching their v1 hash r
 
 ## License
 
-[MIT License](LICENSE).
+[MIT License](LICENSE)
